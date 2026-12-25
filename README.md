@@ -21,11 +21,11 @@ FastAPI, React, MongoDB, Supabase, WebRTC and language models. **[See the site](
 | Project | What it does | Built with |
 | --- | --- | --- |
 | [**Firasa**](https://github.com/yassineXYSN/firasa) | Audits how mature a Tunisian startup really is, scores it on five dimensions and explains every point. Team project. | FastAPI, React, RAG |
-| [**InterviewOps**](https://github.com/yassineXYSN/BBB-Prototype) | Schedules and records video interviews, keeps the transcript and deletes the recording. | FastAPI, React, TypeScript, BigBlueButton |
-| [**Job market skill engine**](https://github.com/yassineXYSN/job-market-ai-cnn) | Reads a CV, matches it to 31 job profiles and suggests what to learn next. | PyTorch, FastAPI |
+| [**InterviewOps**](https://github.com/yassineXYSN/interviewops) | Schedules and records video interviews, keeps the transcript and deletes the recording. | FastAPI, React, TypeScript, BigBlueButton |
+| [**Job market skill engine**](https://github.com/yassineXYSN/job-market-skill-engine) | Reads a CV, matches it to 31 job profiles and suggests what to learn next. | PyTorch, FastAPI |
 | [**Smart Logistics Planner**](https://github.com/yassineXYSN/Projet-Algo) | Guides a warehouse robot with A* and plans its route, with a 3D view. Team project. | Python, TypeScript |
-| [**Interview face analysis**](https://github.com/yassineXYSN/Interviiew-detections-ai) | Tracks gaze and expression live from a webcam. | MediaPipe, WebSockets, React |
-| [**Car rental platform**](https://github.com/yassineXYSN/Projet_application_de_location) | Booking, fleet management and dashboards for three kinds of user. | Angular, FastAPI, MongoDB |
+| [**Interview face analysis**](https://github.com/yassineXYSN/realtime-interview-face-analysis) | Tracks gaze and expression live from a webcam. | MediaPipe, WebSockets, React |
+| [**Car rental platform**](https://github.com/yassineXYSN/car-rental-platform) | Booking, fleet management and dashboards for three kinds of user. | Angular, FastAPI, MongoDB |
 
 ## What I work with
 
